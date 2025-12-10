@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flutter_application_1/main.dart'; // Siguroa nga sakto ni nga import
+import 'package:barangay_resident_app/main.dart'; // Siguroa nga sakto ni nga import
 
 void main() {
   testWidgets('Splash screen loads correctly', (WidgetTester tester) async {

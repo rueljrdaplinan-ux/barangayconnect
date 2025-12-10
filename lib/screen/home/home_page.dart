@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/status_page.dart';
+import 'package:barangay_resident_app/status_page.dart';
 import '../request/request_page.dart';
 
 class HomePage extends StatelessWidget {

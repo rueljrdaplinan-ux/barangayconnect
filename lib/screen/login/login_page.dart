@@ -1,5 +1,5 @@
+import 'package:barangay_resident_app/screen/home/home_page.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/screen/home/home_page.dart';
 // Importa ang imong sunod nga page puhon (example: HomePage)
 // import 'home_page.dart';
 
