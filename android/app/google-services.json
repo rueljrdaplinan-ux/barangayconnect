@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069120827370",
+    "project_id": "barangay-d12825",
+    "storage_bucket": "barangay-d12825.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069120827370:android:765e429df421f79ecd0c93",
+        "android_client_info": {
+          "package_name": "com.RDDavaoTechHub.barangayconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSwHJ4PiSKPnu3evyTzQ6w6ajIAjS5em8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
